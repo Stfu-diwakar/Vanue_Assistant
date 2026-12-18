@@ -6,8 +6,9 @@ graph = {
     "Food Court": ["Washroom"],
     "Washroom": ["Exit"],
     "Seat A": [],
-    "Exit": []
+    "Exit": [],
 }
+
 
 def get_best_route(start, end):
     visited = set()

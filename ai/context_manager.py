@@ -1,5 +1,6 @@
 from utils.crowd import get_crowd_density
 
+
 def build_context():
     crowd_data = get_crowd_density()
 
